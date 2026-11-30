@@ -1382,3 +1382,11 @@ fecha_utc,producto_id,tienda,estado,precio_centavos,precio_lista_centavos,vended
 2026-11-29T21:51:16Z,gameplanet-mario-kart,gameplanet,bloqueado,,,,redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-mario-kart-world-fis)
 2026-11-29T21:51:19Z,sears-estandar,sears,ok,1189900,1399900,SEARS,
 2026-11-29T21:51:22Z,sears-mario-kart,sears,agotado,1295900,1524900,SEARS,
+2026-11-30T11:54:22Z,liverpool-estandar,liverpool,no_encontrado,,,,HTTP 404: el producto necesita URL nueva
+2026-11-30T11:54:25Z,liverpool-bundle-pokemon,liverpool,no_encontrado,,,,HTTP 404: el producto necesita URL nueva
+2026-11-30T11:54:28Z,liverpool-bundle-sports,liverpool,ok,1220017,1469900,Liverpool,
+2026-11-30T11:54:31Z,walmart-estandar,walmart,bloqueado,,,,redirigido fuera de la página de producto (/blocked)
+2026-11-30T11:54:33Z,gameplanet-estandar,gameplanet,bloqueado,,,,redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-adaptador-nintendo-s)
+2026-11-30T11:54:36Z,gameplanet-mario-kart,gameplanet,bloqueado,,,,redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-mario-kart-world-fis)
+2026-11-30T11:54:39Z,sears-estandar,sears,ok,1189900,1399900,SEARS,
+2026-11-30T11:54:42Z,sears-mario-kart,sears,agotado,1295900,1524900,SEARS,
