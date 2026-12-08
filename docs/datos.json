@@ -1,6 +1,6 @@
 {
  "version_formato": 1,
- "generado_utc": "2026-12-08T03:39:53Z",
+ "generado_utc": "2026-12-08T20:36:52Z",
  "precio_objetivo": 950000,
  "mejor": {
   "producto_id": "liverpool-bundle-sports",
@@ -18,7 +18,7 @@
    "estado": "no_encontrado",
    "motivo": "HTTP 404: el producto necesita URL nueva",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-08T03:39:30Z",
+   "ultima_lectura_utc": "2026-12-08T20:36:30Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -31,7 +31,7 @@
     "fecha_utc": "2026-10-05T09:14:40Z"
    },
    "lecturas_ok": 140,
-   "racha_fallos": 1,
+   "racha_fallos": 2,
    "serie": [
     [
      "2026-09-28T19:19:18Z",
@@ -606,7 +606,7 @@
    "estado": "no_encontrado",
    "motivo": "HTTP 404: el producto necesita URL nueva",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-08T03:39:33Z",
+   "ultima_lectura_utc": "2026-12-08T20:36:32Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -619,7 +619,7 @@
     "fecha_utc": "2026-09-28T19:19:22Z"
    },
    "lecturas_ok": 1,
-   "racha_fallos": 184,
+   "racha_fallos": 185,
    "serie": [
     [
      "2026-09-28T19:19:22Z",
@@ -638,7 +638,7 @@
    "estado": "ok",
    "motivo": "",
    "vendedor": "Liverpool",
-   "ultima_lectura_utc": "2026-12-08T03:39:36Z",
+   "ultima_lectura_utc": "2026-12-08T20:36:36Z",
    "precio_actual": 1352308,
    "precio_lista_actual": 1469900,
    "efectivo_actual": 1202308,
@@ -648,9 +648,9 @@
    },
    "maximo": {
     "efectivo": 1202308,
-    "fecha_utc": "2026-12-08T03:39:36Z"
+    "fecha_utc": "2026-12-08T20:36:36Z"
    },
-   "lecturas_ok": 175,
+   "lecturas_ok": 176,
    "racha_fallos": 0,
    "serie": [
     [
@@ -1352,6 +1352,10 @@
     [
      "2026-12-08T03:39:36Z",
      1202308
+    ],
+    [
+     "2026-12-08T20:36:36Z",
+     1202308
     ]
    ]
   },
@@ -1366,7 +1370,7 @@
    "estado": "bloqueado",
    "motivo": "redirigido fuera de la página de producto (/blocked)",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-08T03:39:39Z",
+   "ultima_lectura_utc": "2026-12-08T20:36:39Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -1379,7 +1383,7 @@
     "fecha_utc": "2026-10-06T23:53:48Z"
    },
    "lecturas_ok": 7,
-   "racha_fallos": 12,
+   "racha_fallos": 13,
    "serie": [
     [
      "2026-09-28T19:19:26Z",
@@ -1422,7 +1426,7 @@
    "estado": "bloqueado",
    "motivo": "redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-adaptador-nintendo-s)",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-08T03:39:42Z",
+   "ultima_lectura_utc": "2026-12-08T20:36:41Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -1435,7 +1439,7 @@
     "fecha_utc": "2026-11-13T09:44:22Z"
    },
    "lecturas_ok": 151,
-   "racha_fallos": 34,
+   "racha_fallos": 35,
    "serie": [
     [
      "2026-09-28T19:19:31Z",
@@ -2054,7 +2058,7 @@
    "estado": "bloqueado",
    "motivo": "redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-mario-kart-world-fis)",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-08T03:39:44Z",
+   "ultima_lectura_utc": "2026-12-08T20:36:43Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -2067,7 +2071,7 @@
     "fecha_utc": "2026-11-13T09:44:25Z"
    },
    "lecturas_ok": 151,
-   "racha_fallos": 34,
+   "racha_fallos": 35,
    "serie": [
     [
      "2026-09-28T19:19:33Z",
@@ -2686,7 +2690,7 @@
    "estado": "ok",
    "motivo": "",
    "vendedor": "SEARS",
-   "ultima_lectura_utc": "2026-12-08T03:39:47Z",
+   "ultima_lectura_utc": "2026-12-08T20:36:45Z",
    "precio_actual": 1279900,
    "precio_lista_actual": 1399900,
    "efectivo_actual": 1279900,
@@ -2698,7 +2702,7 @@
     "efectivo": 1399900,
     "fecha_utc": "2026-09-29T14:54:09Z"
    },
-   "lecturas_ok": 185,
+   "lecturas_ok": 186,
    "racha_fallos": 0,
    "serie": [
     [
@@ -3440,6 +3444,10 @@
     [
      "2026-12-08T03:39:47Z",
      1279900
+    ],
+    [
+     "2026-12-08T20:36:45Z",
+     1279900
     ]
    ]
   },
@@ -3454,7 +3462,7 @@
    "estado": "agotado",
    "motivo": "",
    "vendedor": "SEARS",
-   "ultima_lectura_utc": "2026-12-08T03:39:49Z",
+   "ultima_lectura_utc": "2026-12-08T20:36:48Z",
    "precio_actual": 1295900,
    "precio_lista_actual": 1524900,
    "efectivo_actual": 1115900,
