@@ -1,6 +1,6 @@
 {
  "version_formato": 1,
- "generado_utc": "2026-12-24T00:31:05Z",
+ "generado_utc": "2026-12-24T09:00:26Z",
  "precio_objetivo": 950000,
  "mejor": {
   "producto_id": "liverpool-bundle-sports",
@@ -18,7 +18,7 @@
    "estado": "no_encontrado",
    "motivo": "HTTP 404: el producto necesita URL nueva",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-24T00:30:42Z",
+   "ultima_lectura_utc": "2026-12-24T08:59:56Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -31,7 +31,7 @@
     "fecha_utc": "2026-12-18T08:29:41Z"
    },
    "lecturas_ok": 152,
-   "racha_fallos": 5,
+   "racha_fallos": 6,
    "serie": [
     [
      "2026-09-28T19:19:18Z",
@@ -651,27 +651,31 @@
    "url": "https://www.liverpool.com.mx/tienda/pdp/consola-nintendo-switch-2-de-256-gb-edici%C3%B3n-bundle-pok%C3%A9mon/1186172911",
    "valor_extra": 150000,
    "precio_objetivo": 950000,
-   "estado": "no_encontrado",
-   "motivo": "HTTP 404: el producto necesita URL nueva",
-   "vendedor": null,
-   "ultima_lectura_utc": "2026-12-24T00:30:45Z",
-   "precio_actual": null,
-   "precio_lista_actual": null,
-   "efectivo_actual": null,
+   "estado": "ok",
+   "motivo": "",
+   "vendedor": "Liverpool",
+   "ultima_lectura_utc": "2026-12-24T09:00:00Z",
+   "precio_actual": 1236617,
+   "precio_lista_actual": 1489900,
+   "efectivo_actual": 1086617,
    "minimo": {
-    "efectivo": 1220708,
-    "fecha_utc": "2026-09-28T19:19:22Z"
+    "efectivo": 1086617,
+    "fecha_utc": "2026-12-24T09:00:00Z"
    },
    "maximo": {
     "efectivo": 1220708,
     "fecha_utc": "2026-09-28T19:19:22Z"
    },
-   "lecturas_ok": 1,
-   "racha_fallos": 216,
+   "lecturas_ok": 2,
+   "racha_fallos": 0,
    "serie": [
     [
      "2026-09-28T19:19:22Z",
      1220708
+    ],
+    [
+     "2026-12-24T09:00:00Z",
+     1086617
     ]
    ]
   },
@@ -686,7 +690,7 @@
    "estado": "ok",
    "motivo": "",
    "vendedor": "Liverpool",
-   "ultima_lectura_utc": "2026-12-24T00:30:49Z",
+   "ultima_lectura_utc": "2026-12-24T09:00:04Z",
    "precio_actual": 1220017,
    "precio_lista_actual": 1469900,
    "efectivo_actual": 1070017,
@@ -698,7 +702,7 @@
     "efectivo": 1202308,
     "fecha_utc": "2026-12-09T15:06:15Z"
    },
-   "lecturas_ok": 207,
+   "lecturas_ok": 208,
    "racha_fallos": 0,
    "serie": [
     [
@@ -1528,6 +1532,10 @@
     [
      "2026-12-24T00:30:49Z",
      1070017
+    ],
+    [
+     "2026-12-24T09:00:04Z",
+     1070017
     ]
    ]
   },
@@ -1542,7 +1550,7 @@
    "estado": "bloqueado",
    "motivo": "redirigido fuera de la página de producto (/blocked)",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-24T00:30:51Z",
+   "ultima_lectura_utc": "2026-12-24T09:00:06Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -1555,7 +1563,7 @@
     "fecha_utc": "2026-10-06T23:53:48Z"
    },
    "lecturas_ok": 7,
-   "racha_fallos": 7,
+   "racha_fallos": 8,
    "serie": [
     [
      "2026-09-28T19:19:26Z",
@@ -1598,7 +1606,7 @@
    "estado": "bloqueado",
    "motivo": "redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-adaptador-nintendo-s)",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-24T00:30:54Z",
+   "ultima_lectura_utc": "2026-12-24T09:00:08Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -1611,7 +1619,7 @@
     "fecha_utc": "2026-11-13T09:44:22Z"
    },
    "lecturas_ok": 151,
-   "racha_fallos": 66,
+   "racha_fallos": 67,
    "serie": [
     [
      "2026-09-28T19:19:31Z",
@@ -2230,7 +2238,7 @@
    "estado": "bloqueado",
    "motivo": "redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-mario-kart-world-fis)",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-24T00:30:56Z",
+   "ultima_lectura_utc": "2026-12-24T09:00:11Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -2243,7 +2251,7 @@
     "fecha_utc": "2026-11-13T09:44:25Z"
    },
    "lecturas_ok": 151,
-   "racha_fallos": 66,
+   "racha_fallos": 67,
    "serie": [
     [
      "2026-09-28T19:19:33Z",
@@ -2862,7 +2870,7 @@
    "estado": "ok",
    "motivo": "",
    "vendedor": "SEARS",
-   "ultima_lectura_utc": "2026-12-24T00:30:59Z",
+   "ultima_lectura_utc": "2026-12-24T09:00:17Z",
    "precio_actual": 1179900,
    "precio_lista_actual": 1399900,
    "efectivo_actual": 1179900,
@@ -2874,7 +2882,7 @@
     "efectivo": 1399900,
     "fecha_utc": "2026-09-29T14:54:09Z"
    },
-   "lecturas_ok": 217,
+   "lecturas_ok": 218,
    "racha_fallos": 0,
    "serie": [
     [
@@ -3744,6 +3752,10 @@
     [
      "2026-12-24T00:30:59Z",
      1179900
+    ],
+    [
+     "2026-12-24T09:00:17Z",
+     1179900
     ]
    ]
   },
@@ -3758,7 +3770,7 @@
    "estado": "agotado",
    "motivo": "",
    "vendedor": "SEARS",
-   "ultima_lectura_utc": "2026-12-24T00:31:01Z",
+   "ultima_lectura_utc": "2026-12-24T09:00:22Z",
    "precio_actual": 1295900,
    "precio_lista_actual": 1524900,
    "efectivo_actual": 1115900,
