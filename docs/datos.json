@@ -1,6 +1,6 @@
 {
  "version_formato": 1,
- "generado_utc": "2026-12-26T23:47:53Z",
+ "generado_utc": "2026-12-27T09:00:37Z",
  "precio_objetivo": 950000,
  "mejor": {
   "producto_id": "liverpool-bundle-sports",
@@ -18,7 +18,7 @@
    "estado": "ok",
    "motivo": "",
    "vendedor": "Liverpool",
-   "ultima_lectura_utc": "2026-12-26T23:47:26Z",
+   "ultima_lectura_utc": "2026-12-27T09:00:10Z",
    "precio_actual": 1499900,
    "precio_lista_actual": 1899900,
    "efectivo_actual": 1499900,
@@ -30,7 +30,7 @@
     "efectivo": 1689900,
     "fecha_utc": "2026-12-18T08:29:41Z"
    },
-   "lecturas_ok": 160,
+   "lecturas_ok": 161,
    "racha_fallos": 0,
    "serie": [
     [
@@ -672,6 +672,10 @@
     [
      "2026-12-26T23:47:26Z",
      1499900
+    ],
+    [
+     "2026-12-27T09:00:10Z",
+     1499900
     ]
    ]
   },
@@ -686,7 +690,7 @@
    "estado": "ok",
    "motivo": "",
    "vendedor": "Liverpool",
-   "ultima_lectura_utc": "2026-12-26T23:47:30Z",
+   "ultima_lectura_utc": "2026-12-27T09:00:14Z",
    "precio_actual": 1236617,
    "precio_lista_actual": 1489900,
    "efectivo_actual": 1086617,
@@ -698,7 +702,7 @@
     "efectivo": 1220708,
     "fecha_utc": "2026-09-28T19:19:22Z"
    },
-   "lecturas_ok": 10,
+   "lecturas_ok": 11,
    "racha_fallos": 0,
    "serie": [
     [
@@ -740,6 +744,10 @@
     [
      "2026-12-26T23:47:30Z",
      1086617
+    ],
+    [
+     "2026-12-27T09:00:14Z",
+     1086617
     ]
    ]
   },
@@ -754,7 +762,7 @@
    "estado": "ok",
    "motivo": "",
    "vendedor": "Liverpool",
-   "ultima_lectura_utc": "2026-12-26T23:47:34Z",
+   "ultima_lectura_utc": "2026-12-27T09:00:17Z",
    "precio_actual": 1220017,
    "precio_lista_actual": 1469900,
    "efectivo_actual": 1070017,
@@ -766,7 +774,7 @@
     "efectivo": 1202308,
     "fecha_utc": "2026-12-09T15:06:15Z"
    },
-   "lecturas_ok": 216,
+   "lecturas_ok": 217,
    "racha_fallos": 0,
    "serie": [
     [
@@ -1632,6 +1640,10 @@
     [
      "2026-12-26T23:47:34Z",
      1070017
+    ],
+    [
+     "2026-12-27T09:00:17Z",
+     1070017
     ]
    ]
   },
@@ -1643,13 +1655,13 @@
    "url": "https://www.walmart.com.mx/ip/consola-nintendo-switch-2-256-gb/00004549688581",
    "valor_extra": 0,
    "precio_objetivo": 950000,
-   "estado": "bloqueado",
-   "motivo": "redirigido fuera de la página de producto (/blocked)",
-   "vendedor": null,
-   "ultima_lectura_utc": "2026-12-26T23:47:37Z",
-   "precio_actual": null,
-   "precio_lista_actual": null,
-   "efectivo_actual": null,
+   "estado": "tercero",
+   "motivo": "vendido por VYSE GLOBAL",
+   "vendedor": "VYSE GLOBAL",
+   "ultima_lectura_utc": "2026-12-27T09:00:20Z",
+   "precio_actual": 1677610,
+   "precio_lista_actual": 2264774,
+   "efectivo_actual": 1677610,
    "minimo": {
     "efectivo": 999900,
     "fecha_utc": "2026-11-13T20:55:38Z"
@@ -1659,7 +1671,7 @@
     "fecha_utc": "2026-10-06T23:53:48Z"
    },
    "lecturas_ok": 7,
-   "racha_fallos": 16,
+   "racha_fallos": 0,
    "serie": [
     [
      "2026-09-28T19:19:26Z",
@@ -1702,7 +1714,7 @@
    "estado": "bloqueado",
    "motivo": "redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-adaptador-nintendo-s)",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-26T23:47:39Z",
+   "ultima_lectura_utc": "2026-12-27T09:00:23Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -1715,7 +1727,7 @@
     "fecha_utc": "2026-11-13T09:44:22Z"
    },
    "lecturas_ok": 151,
-   "racha_fallos": 75,
+   "racha_fallos": 76,
    "serie": [
     [
      "2026-09-28T19:19:31Z",
@@ -2334,7 +2346,7 @@
    "estado": "bloqueado",
    "motivo": "redirigido fuera de la página de producto (/products/consola-nintendo-switch-2-con-mario-kart-world-fis)",
    "vendedor": null,
-   "ultima_lectura_utc": "2026-12-26T23:47:41Z",
+   "ultima_lectura_utc": "2026-12-27T09:00:25Z",
    "precio_actual": null,
    "precio_lista_actual": null,
    "efectivo_actual": null,
@@ -2347,7 +2359,7 @@
     "fecha_utc": "2026-11-13T09:44:25Z"
    },
    "lecturas_ok": 151,
-   "racha_fallos": 75,
+   "racha_fallos": 76,
    "serie": [
     [
      "2026-09-28T19:19:33Z",
@@ -2966,7 +2978,7 @@
    "estado": "ok",
    "motivo": "",
    "vendedor": "SEARS",
-   "ultima_lectura_utc": "2026-12-26T23:47:44Z",
+   "ultima_lectura_utc": "2026-12-27T09:00:28Z",
    "precio_actual": 1179900,
    "precio_lista_actual": 1399900,
    "efectivo_actual": 1179900,
@@ -2978,7 +2990,7 @@
     "efectivo": 1399900,
     "fecha_utc": "2026-09-29T14:54:09Z"
    },
-   "lecturas_ok": 226,
+   "lecturas_ok": 227,
    "racha_fallos": 0,
    "serie": [
     [
@@ -3884,6 +3896,10 @@
     [
      "2026-12-26T23:47:44Z",
      1179900
+    ],
+    [
+     "2026-12-27T09:00:28Z",
+     1179900
     ]
    ]
   },
@@ -3898,7 +3914,7 @@
    "estado": "agotado",
    "motivo": "",
    "vendedor": "SEARS",
-   "ultima_lectura_utc": "2026-12-26T23:47:49Z",
+   "ultima_lectura_utc": "2026-12-27T09:00:33Z",
    "precio_actual": 1295900,
    "precio_lista_actual": 1524900,
    "efectivo_actual": 1115900,
